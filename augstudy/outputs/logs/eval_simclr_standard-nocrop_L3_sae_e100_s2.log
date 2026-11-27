@@ -1,0 +1,6 @@
+simclr_standard-nocrop_L3_sae_e100_s2 iu_cardiomegaly b=None: AUROC 0.8971 [0.8500, 0.9376]
+simclr_standard-nocrop_L3_sae_e100_s2 iu_opacity b=None: AUROC 0.7672 [0.7030, 0.8273]
+simclr_standard-nocrop_L3_sae_e100_s2 iu_atelectasis b=None: AUROC 0.7663 [0.6936, 0.8321]
+simclr_standard-nocrop_L3_sae_e100_s2 sz_tb b=None: AUROC 0.9099 [0.8571, 0.9518]
+simclr_standard-nocrop_L3_sae_e100_s2 mg_tb b=None: AUROC 0.6541 [0.5584, 0.7446]
+simclr_standard-nocrop_L3_sae_e100_s2 js_nodule b=None: AUROC 0.5110 [0.3198, 0.7127]

@@ -22,7 +22,7 @@ def msd(x):
 
 
 # ---- 1. LOO causal table (SimCLR, SAE stem): K1 typicality AUROC + downstream AUROC
-k = pd.concat([pd.read_csv("knowledge_ssl.csv"), pd.read_csv("knowledge_ssl_loo.csv")]).drop_duplicates("model")
+k = pd.concat([pd.read_csv(f) for f in ("knowledge_ssl.csv", "knowledge_ssl_loo.csv", "knowledge_ssl_loo2.csv") if os.path.exists(f)]).drop_duplicates("model")
 k["cond"] = k.model.str.extract(r"^simclr_(.+)_L3_sae")[0]
 k["seed"] = k.model.str.extract(r"_s(\d)$")[0]
 au = pd.read_csv("auroc.csv")

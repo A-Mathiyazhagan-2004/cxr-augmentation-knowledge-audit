@@ -1,0 +1,6 @@
+simclr_standard-nojit_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.9428 [0.9120, 0.9672]
+simclr_standard-nojit_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.8193 [0.7634, 0.8685]
+simclr_standard-nojit_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8332 [0.7698, 0.8892]
+simclr_standard-nojit_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9263 [0.8787, 0.9639]
+simclr_standard-nojit_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6099 [0.5083, 0.7012]
+simclr_standard-nojit_L3_sae_e100_s1 js_nodule b=None: AUROC 0.5899 [0.3660, 0.7977]

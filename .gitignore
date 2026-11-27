@@ -4,8 +4,8 @@ __pycache__/
 *.pth
 *.npy
 *.bak*
-outputs/cache/
-outputs/ssl/
-outputs/reference/
-outputs/banks/
-outputs/done/
+**/outputs/cache/
+**/outputs/ssl/
+**/outputs/reference/
+**/outputs/banks/
+**/outputs/done/

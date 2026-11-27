@@ -1,0 +1,8 @@
+model,n,n_left,K7_side_auroc
+raw_pixels_32x32,375,136,0.7127122815653458
+simclr_standard-nojit_L3_sae_e100_s1,375,136,0.5291348757076052
+simclr_standard-nojit_L3_sae_e100_s2,375,136,0.5336266305685454
+simclr_standard-nocrop_L3_sae_e100_s1,375,136,0.5268274673886291
+simclr_standard-nocrop_L3_sae_e100_s2,375,136,0.4975079990155058
+simclr_standard-noblur_L3_sae_e100_s1,375,136,0.6235540241201082
+simclr_standard-noblur_L3_sae_e100_s2,375,136,0.5834974157026827
