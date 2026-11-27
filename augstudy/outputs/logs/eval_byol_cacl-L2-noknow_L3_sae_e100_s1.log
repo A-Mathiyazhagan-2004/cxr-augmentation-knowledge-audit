@@ -1,0 +1,6 @@
+byol_cacl-L2-noknow_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.9426 [0.9083, 0.9706]
+byol_cacl-L2-noknow_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.8040 [0.7425, 0.8602]
+byol_cacl-L2-noknow_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8151 [0.7466, 0.8768]
+byol_cacl-L2-noknow_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9364 [0.8942, 0.9710]
+byol_cacl-L2-noknow_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6888 [0.5936, 0.7725]
+byol_cacl-L2-noknow_L3_sae_e100_s1 js_nodule b=None: AUROC 0.5921 [0.4000, 0.7700]

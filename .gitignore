@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npy
+*.bak*
+outputs/cache/
+outputs/ssl/
+outputs/reference/
+outputs/banks/
+outputs/done/

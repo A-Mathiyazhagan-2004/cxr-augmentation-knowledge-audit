@@ -1,0 +1,7 @@
+[skip] ssl_simclr_tav_L3_sae_e20_s0
+[skip] eval_simclr_tav_L3_sae_e20_s0
+[2026-11-14 10:23:42] START ssl_moco_tav_L3_sae_e20_s0
+[2026-11-14 11:13:00] DONE  ssl_moco_tav_L3_sae_e20_s0
+[2026-11-14 11:13:00] START eval_moco_tav_L3_sae_e20_s0
+[2026-11-14 11:20:03] DONE  eval_moco_tav_L3_sae_e20_s0
+[2026-11-14 11:20:03] START ssl_byol_tav_L3_sae_e20_s0

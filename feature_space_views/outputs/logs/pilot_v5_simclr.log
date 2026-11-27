@@ -1,0 +1,31 @@
+RUN simclr_v5_L3_sae_e20_s0
+bank members: ['base', 'hf', 'lf', 'clahe', 'mask']
+[simclr_v5_L3_sae_e20_s0] ep 001/20 loss=2.5791 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 002/20 loss=1.4713 (77s)
+[simclr_v5_L3_sae_e20_s0] ep 003/20 loss=1.2884 (77s)
+[simclr_v5_L3_sae_e20_s0] ep 004/20 loss=1.2070 (77s)
+[simclr_v5_L3_sae_e20_s0] ep 005/20 loss=1.1663 (77s)
+[simclr_v5_L3_sae_e20_s0] ep 006/20 loss=1.1412 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 007/20 loss=1.1263 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 008/20 loss=1.1134 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 009/20 loss=1.1049 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 010/20 loss=1.1013 (78s)
+[simclr_v5_L3_sae_e20_s0] ep 011/20 loss=1.0934 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 012/20 loss=1.0862 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 013/20 loss=1.0806 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 014/20 loss=1.0759 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 015/20 loss=1.0713 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 016/20 loss=1.0666 (80s)
+[simclr_v5_L3_sae_e20_s0] ep 017/20 loss=1.0622 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 018/20 loss=1.0590 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 019/20 loss=1.0570 (79s)
+[simclr_v5_L3_sae_e20_s0] ep 020/20 loss=1.0559 (80s)
+simclr_v5_L3_sae_e20_s0 effusion b=100: AUROC 0.8294 [0.7894, 0.8687]
+simclr_v5_L3_sae_e20_s0 effusion b=300: AUROC 0.8315 [0.7891, 0.8694]
+simclr_v5_L3_sae_e20_s0 effusion b=600: AUROC 0.8418 [0.8017, 0.8775]
+simclr_v5_L3_sae_e20_s0 cardiomegaly b=100: AUROC 0.8712 [0.8333, 0.9045]
+simclr_v5_L3_sae_e20_s0 cardiomegaly b=300: AUROC 0.8587 [0.8178, 0.8946]
+simclr_v5_L3_sae_e20_s0 cardiomegaly b=600: AUROC 0.8748 [0.8375, 0.9066]
+simclr_v5_L3_sae_e20_s0 pneumothorax b=100: AUROC 0.7742 [0.7272, 0.8209]
+simclr_v5_L3_sae_e20_s0 pneumothorax b=300: AUROC 0.7824 [0.7365, 0.8273]
+simclr_v5_L3_sae_e20_s0 pneumothorax b=600: AUROC 0.8017 [0.7583, 0.8441]

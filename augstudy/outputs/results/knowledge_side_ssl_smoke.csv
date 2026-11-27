@@ -1,0 +1,3 @@
+model,n,n_left,K7_side_auroc
+raw_pixels_32x32,375,136,0.7127122815653458
+simclr_none_L3_sae_e100_s0,375,136,0.6384444991385676

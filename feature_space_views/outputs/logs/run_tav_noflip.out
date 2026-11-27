@@ -1,0 +1,8 @@
+[2026-11-14 10:27:39] START ssl_simclr_tavplaus_L3_sae_e20_s0
+[2026-11-14 11:31:51] DONE  ssl_simclr_tavplaus_L3_sae_e20_s0
+[2026-11-14 11:31:51] START eval_simclr_tavplaus_L3_sae_e20_s0
+[2026-11-14 11:37:06] DONE  eval_simclr_tavplaus_L3_sae_e20_s0
+{'run': 'simclr_tavplaus_L3_sae_e20_s0', 'method': 'simclr', 'condition': 'tav', 'seed': 0, 'flip_auroc': 0.9832, 'flip_cos': 0.9572, 'rot_r2': 0.9728}
+{'run': 'moco_standard_L3_sae_e20_s0', 'method': 'moco', 'condition': 'standard', 'seed': 0, 'flip_auroc': 0.9538, 'flip_cos': 0.9954, 'rot_r2': 0.93}
+{'run': 'moco_safe_L3_sae_e20_s0', 'method': 'moco', 'condition': 'safe', 'seed': 0, 'flip_auroc': 0.9151, 'flip_cos': 0.9352, 'rot_r2': 0.8528}
+NOFLIP DONE Sat Nov 14 11:39:32 UTC 2026

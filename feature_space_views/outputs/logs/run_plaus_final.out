@@ -1,0 +1,7 @@
+[skip] ssl_simclr_tavplaus_L3_sae_e20_s0
+[skip] eval_simclr_tavplaus_L3_sae_e20_s0
+[2026-11-14 11:40:26] START ssl_moco_tavplaus_L3_sae_e20_s0
+[2026-11-14 12:04:09] DONE  ssl_moco_tavplaus_L3_sae_e20_s0
+[2026-11-14 12:04:09] START eval_moco_tavplaus_L3_sae_e20_s0
+[2026-11-14 12:08:20] DONE  eval_moco_tavplaus_L3_sae_e20_s0
+[2026-11-14 12:08:20] START ssl_byol_tavplaus_L3_sae_e20_s0

@@ -1,0 +1,8 @@
+RUN byol_tav_L3_sae_e20_s0
+bank members: ['base', 'cosine', 'ssim', 'nmi', 'epi']
+[byol_tav_L3_sae_e20_s0] ep 001/20 loss=1.8181 branch=2.580 crop=0.123 flip=1.209 gamma=0.158 rot=0.589 (251s)
+[byol_tav_L3_sae_e20_s0] ep 002/20 loss=0.7738 branch=2.284 crop=0.054 flip=0.379 gamma=0.139 rot=0.225 (238s)
+[byol_tav_L3_sae_e20_s0] ep 003/20 loss=0.5521 branch=2.243 crop=0.044 flip=0.251 gamma=0.133 rot=0.162 (210s)
+[byol_tav_L3_sae_e20_s0] ep 004/20 loss=0.4740 branch=2.222 crop=0.040 flip=0.209 gamma=0.130 rot=0.146 (123s)
+[byol_tav_L3_sae_e20_s0] ep 005/20 loss=0.4166 branch=2.210 crop=0.037 flip=0.170 gamma=0.124 rot=0.129 (112s)
+[byol_tav_L3_sae_e20_s0] ep 006/20 loss=0.3981 branch=2.203 crop=0.035 flip=0.163 gamma=0.118 rot=0.125 (124s)

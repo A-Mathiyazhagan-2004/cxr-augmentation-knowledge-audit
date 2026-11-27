@@ -1,0 +1,9 @@
+effusion 100 {'base': 0.722, 'cosine': 0.713, 'ssim': 0.709, 'nmi': 0.72, 'epi': 0.715, 'concat_all': 0.715, 'mean_all': 0.713}
+effusion 600 {'base': 0.791, 'cosine': 0.787, 'ssim': 0.78, 'nmi': 0.777, 'epi': 0.765, 'concat_all': 0.786, 'mean_all': 0.765}
+cardiomegaly 100 {'base': 0.723, 'cosine': 0.718, 'ssim': 0.724, 'nmi': 0.706, 'epi': 0.706, 'concat_all': 0.721, 'mean_all': 0.707}
+cardiomegaly 600 {'base': 0.772, 'cosine': 0.758, 'ssim': 0.717, 'nmi': 0.744, 'epi': 0.748, 'concat_all': 0.749, 'mean_all': 0.749}
+pneumothorax 100 {'base': 0.601, 'cosine': 0.613, 'ssim': 0.614, 'nmi': 0.614, 'epi': 0.611, 'concat_all': 0.598, 'mean_all': 0.613}
+pneumothorax 600 {'base': 0.703, 'cosine': 0.707, 'ssim': 0.664, 'nmi': 0.659, 'epi': 0.696, 'concat_all': 0.66, 'mean_all': 0.69}
+MEAN {'base': 0.7186, 'cosine': 0.7158, 'ssim': 0.7012, 'nmi': 0.7035, 'epi': 0.7069, 'concat_all': 0.705, 'mean_all': 0.7061}
+
+[exited with code 0]

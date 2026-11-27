@@ -1,0 +1,18 @@
+Caching 622 images -> /home/mathi/contrastive learning paper/augstudy/outputs/cache/img_622_ea3dc48f1783.npy
+geometry L0 done
+geometry L1 done
+geometry L2 done
+geometry L3 done
+   level    kind  ds  lesion_kept  lesion_lost  pair_discordant  out_of_field  lung_kept  laterality_swap  one_lung_missing
+0     L0  lesion  js        1.000        0.000            0.000         0.000        NaN              NaN               NaN
+1     L0  lesion  sz        1.000        0.000            0.000         0.000        NaN              NaN               NaN
+2     L0    lung  mg          NaN          NaN              NaN         0.000      1.000            0.000             0.000
+3     L1  lesion  js        0.990        0.001            0.001         0.016        NaN              NaN               NaN
+4     L1  lesion  sz        0.989        0.000            0.000         0.016        NaN              NaN               NaN
+5     L1    lung  mg          NaN          NaN              NaN         0.016      0.986            0.000             0.000
+6     L2  lesion  js        0.836        0.112            0.181         0.016        NaN              NaN               NaN
+7     L2  lesion  sz        0.844        0.040            0.065         0.016        NaN              NaN               NaN
+8     L2    lung  mg          NaN          NaN              NaN         0.016      0.829            0.506             0.002
+9     L3  lesion  js        0.742        0.226            0.318         0.000        NaN              NaN               NaN
+10    L3  lesion  sz        0.743        0.119            0.168         0.000        NaN              NaN               NaN
+11    L3    lung  mg          NaN          NaN              NaN         0.000      0.733            0.498             0.053

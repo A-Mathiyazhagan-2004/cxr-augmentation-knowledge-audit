@@ -1,0 +1,36 @@
+0 effusion 100 base=0.751/0.722 hf=0.750/0.724 lf=0.761/0.723 clahe=0.742/0.722 mask=0.747/0.724 base+hf=0.749/0.725 base+lf=0.754/0.725 base+clahe=0.740/0.723 base+mask=0.743/0.725 all=0.734/0.723
+0 effusion 600 base=0.789/0.791 hf=0.815/0.780 lf=0.795/0.771 clahe=0.799/0.781 mask=0.797/0.771 base+hf=0.801/0.797 base+lf=0.797/0.790 base+clahe=0.797/0.794 base+mask=0.796/0.793 all=0.807/0.791
+0 cardiomegaly 100 base=0.701/0.723 hf=0.690/0.725 lf=0.708/0.722 clahe=0.682/0.721 mask=0.701/0.719 base+hf=0.690/0.729 base+lf=0.700/0.729 base+clahe=0.685/0.728 base+mask=0.693/0.729 all=0.687/0.731
+0 cardiomegaly 600 base=0.837/0.772 hf=0.836/0.766 lf=0.819/0.748 clahe=0.830/0.777 mask=0.840/0.770 base+hf=0.846/0.767 base+lf=0.834/0.760 base+clahe=0.844/0.778 base+mask=0.846/0.778 all=0.839/0.770
+0 pneumothorax 100 base=0.578/0.577 hf=0.561/0.579 lf=0.545/0.571 clahe=0.577/0.572 mask=0.548/0.576 base+hf=0.564/0.573 base+lf=0.570/0.580 base+clahe=0.576/0.577 base+mask=0.563/0.574 all=0.568/0.578
+0 pneumothorax 600 base=0.751/0.703 hf=0.780/0.669 lf=0.754/0.686 clahe=0.769/0.707 mask=0.752/0.710 base+hf=0.762/0.700 base+lf=0.756/0.695 base+clahe=0.767/0.700 base+mask=0.758/0.705 all=0.773/0.697
+Caching 200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_200_e22b77a26aa3.npy
+  cached 0/200
+1 effusion 100 base=0.754/0.759 hf=0.776/0.756 lf=0.758/0.763 clahe=0.761/0.754 mask=0.765/0.762 base+hf=0.769/0.755 base+lf=0.756/0.760 base+clahe=0.759/0.752 base+mask=0.760/0.760 all=0.765/0.755
+Caching 1200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_1200_c9d90a1c69a6.npy
+  cached 0/1200
+1 effusion 600 base=0.770/0.795 hf=0.808/0.794 lf=0.792/0.783 clahe=0.800/0.792 mask=0.804/0.784 base+hf=0.787/0.788 base+lf=0.782/0.795 base+clahe=0.787/0.799 base+mask=0.788/0.787 all=0.802/0.800
+Caching 200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_200_e862122c93b0.npy
+  cached 0/200
+1 cardiomegaly 100 base=0.792/0.709 hf=0.793/0.705 lf=0.773/0.709 clahe=0.783/0.710 mask=0.794/0.704 base+hf=0.794/0.707 base+lf=0.783/0.711 base+clahe=0.788/0.710 base+mask=0.794/0.709 all=0.788/0.711
+Caching 1200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_1200_ff2fc9d75b6f.npy
+  cached 0/1200
+1 cardiomegaly 600 base=0.832/0.779 hf=0.830/0.780 lf=0.816/0.762 clahe=0.827/0.790 mask=0.834/0.780 base+hf=0.840/0.782 base+lf=0.830/0.775 base+clahe=0.837/0.790 base+mask=0.840/0.787 all=0.840/0.786
+Caching 200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_200_91a1c1ead9c5.npy
+  cached 0/200
+1 pneumothorax 100 base=0.717/0.665 hf=0.724/0.672 lf=0.710/0.672 clahe=0.694/0.671 mask=0.719/0.670 base+hf=0.728/0.676 base+lf=0.720/0.670 base+clahe=0.710/0.670 base+mask=0.718/0.671 all=0.710/0.670
+Caching 1200 images -> /home/mathi/contrastive learning paper/outputs/cache/img_1200_38944c81984d.npy
+  cached 0/1200
+1 pneumothorax 600 base=0.769/0.697 hf=0.763/0.706 lf=0.761/0.693 clahe=0.784/0.704 mask=0.774/0.703 base+hf=0.774/0.697 base+lf=0.778/0.690 base+clahe=0.790/0.692 base+mask=0.785/0.696 all=0.794/0.694
+
+MEAN (val / test) over tasks x budgets x seeds:
+  base           val=0.7533  test=0.7242
+  hf             val=0.7606  test=0.7213
+  lf             val=0.7492  test=0.7167
+  clahe          val=0.7540  test=0.7251
+  mask           val=0.7562  test=0.7230
+  base+hf        val=0.7586  test=0.7247
+  base+lf        val=0.7550  test=0.7234
+  base+clahe     val=0.7567  test=0.7262
+  base+mask      val=0.7571  test=0.7262
+  all            val=0.7590  test=0.7256

@@ -1,0 +1,57 @@
+[skip] reference
+[skip] clinical_conf
+[skip] ssl_simclr_none_L3_sae_e100_s0
+[skip] eval_simclr_none_L3_sae_e100_s0
+[skip] ssl_moco_none_L3_sae_e100_s0
+[skip] eval_moco_none_L3_sae_e100_s0
+[skip] ssl_byol_none_L3_sae_e100_s0
+[skip] eval_byol_none_L3_sae_e100_s0
+[2026-11-26 14:20:35] START ssl_simclr_safe_L3_sae_e100_s0
+[2026-11-26 14:30:17] DONE  ssl_simclr_safe_L3_sae_e100_s0
+[2026-11-26 14:30:17] START eval_simclr_safe_L3_sae_e100_s0
+[2026-11-26 14:31:20] DONE  eval_simclr_safe_L3_sae_e100_s0
+[2026-11-26 14:31:20] START ssl_moco_safe_L3_sae_e100_s0
+[2026-11-26 14:38:21] DONE  ssl_moco_safe_L3_sae_e100_s0
+[2026-11-26 14:38:21] START eval_moco_safe_L3_sae_e100_s0
+[2026-11-26 14:39:43] DONE  eval_moco_safe_L3_sae_e100_s0
+[2026-11-26 14:39:43] START ssl_byol_safe_L3_sae_e100_s0
+[2026-11-26 14:51:55] DONE  ssl_byol_safe_L3_sae_e100_s0
+[2026-11-26 14:51:55] START eval_byol_safe_L3_sae_e100_s0
+[2026-11-26 14:53:11] DONE  eval_byol_safe_L3_sae_e100_s0
+[2026-11-26 14:53:11] START ssl_simclr_moderate_L3_sae_e100_s0
+[2026-11-26 15:02:44] DONE  ssl_simclr_moderate_L3_sae_e100_s0
+[2026-11-26 15:02:44] START eval_simclr_moderate_L3_sae_e100_s0
+[2026-11-26 15:03:55] DONE  eval_simclr_moderate_L3_sae_e100_s0
+[2026-11-26 15:03:55] START ssl_moco_moderate_L3_sae_e100_s0
+[2026-11-26 15:11:29] DONE  ssl_moco_moderate_L3_sae_e100_s0
+[2026-11-26 15:11:29] START eval_moco_moderate_L3_sae_e100_s0
+[2026-11-26 15:13:32] DONE  eval_moco_moderate_L3_sae_e100_s0
+[2026-11-26 15:13:32] START ssl_byol_moderate_L3_sae_e100_s0
+[2026-11-26 15:26:14] DONE  ssl_byol_moderate_L3_sae_e100_s0
+[2026-11-26 15:26:14] START eval_byol_moderate_L3_sae_e100_s0
+[2026-11-26 15:28:05] DONE  eval_byol_moderate_L3_sae_e100_s0
+[2026-11-26 15:28:05] START ssl_simclr_standard_L3_sae_e100_s0
+[2026-11-26 15:37:59] DONE  ssl_simclr_standard_L3_sae_e100_s0
+[2026-11-26 15:37:59] START eval_simclr_standard_L3_sae_e100_s0
+[2026-11-26 15:39:36] DONE  eval_simclr_standard_L3_sae_e100_s0
+[2026-11-26 15:39:36] START ssl_moco_standard_L3_sae_e100_s0
+[2026-11-26 15:46:52] DONE  ssl_moco_standard_L3_sae_e100_s0
+[2026-11-26 15:46:52] START eval_moco_standard_L3_sae_e100_s0
+[2026-11-26 15:49:06] DONE  eval_moco_standard_L3_sae_e100_s0
+[2026-11-26 15:49:06] START ssl_byol_standard_L3_sae_e100_s0
+[2026-11-26 16:01:24] DONE  ssl_byol_standard_L3_sae_e100_s0
+[2026-11-26 16:01:24] START eval_byol_standard_L3_sae_e100_s0
+[2026-11-26 16:03:27] DONE  eval_byol_standard_L3_sae_e100_s0
+[2026-11-26 16:03:27] START ssl_simclr_v3_L3_sae_e100_s0
+[2026-11-26 16:14:10] DONE  ssl_simclr_v3_L3_sae_e100_s0
+[2026-11-26 16:14:10] START eval_simclr_v3_L3_sae_e100_s0
+[2026-11-26 16:15:42] DONE  eval_simclr_v3_L3_sae_e100_s0
+[2026-11-26 16:15:42] START ssl_moco_v3_L3_sae_e100_s0
+[2026-11-26 16:23:53] DONE  ssl_moco_v3_L3_sae_e100_s0
+[2026-11-26 16:23:53] START eval_moco_v3_L3_sae_e100_s0
+[2026-11-26 16:25:42] DONE  eval_moco_v3_L3_sae_e100_s0
+[2026-11-26 16:25:42] START ssl_byol_v3_L3_sae_e100_s0
+[2026-11-26 16:39:06] DONE  ssl_byol_v3_L3_sae_e100_s0
+[2026-11-26 16:39:06] START eval_byol_v3_L3_sae_e100_s0
+[2026-11-26 16:41:16] DONE  eval_byol_v3_L3_sae_e100_s0
+STUDY BASELINES DONE Thu Nov 26 16:41:16 UTC 2026

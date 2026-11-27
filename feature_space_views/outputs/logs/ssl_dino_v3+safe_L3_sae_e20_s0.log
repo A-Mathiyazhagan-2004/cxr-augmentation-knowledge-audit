@@ -1,0 +1,23 @@
+RUN dino_v3+safe_L3_sae_e20_s0
+bank members: ['base', 'cosine', 'ssim', 'nmi', 'epi']
+/home/mathi/.miniconda3/envs/llmenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[dino_v3+safe_L3_sae_e20_s0] ep 001/20 loss=6.3909 (128s)
+[dino_v3+safe_L3_sae_e20_s0] ep 002/20 loss=2.3395 (129s)
+[dino_v3+safe_L3_sae_e20_s0] ep 003/20 loss=1.1473 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 004/20 loss=1.0202 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 005/20 loss=1.0897 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 006/20 loss=1.2072 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 007/20 loss=1.3426 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 008/20 loss=1.4450 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 009/20 loss=1.5293 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 010/20 loss=1.5546 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 011/20 loss=1.5417 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 012/20 loss=1.5162 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 013/20 loss=1.4842 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 014/20 loss=1.4580 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 015/20 loss=1.4199 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 016/20 loss=1.3907 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 017/20 loss=1.3555 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 018/20 loss=1.3344 (131s)
+[dino_v3+safe_L3_sae_e20_s0] ep 019/20 loss=1.3133 (13298s)

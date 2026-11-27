@@ -1,0 +1,6 @@
+moco_standard_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.8955 [0.8480, 0.9339]
+moco_standard_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.7524 [0.6883, 0.8149]
+moco_standard_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8235 [0.7610, 0.8803]
+moco_standard_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9123 [0.8608, 0.9568]
+moco_standard_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6108 [0.5122, 0.6996]
+moco_standard_L3_sae_e100_s1 js_nodule b=None: AUROC 0.5526 [0.3555, 0.7434]

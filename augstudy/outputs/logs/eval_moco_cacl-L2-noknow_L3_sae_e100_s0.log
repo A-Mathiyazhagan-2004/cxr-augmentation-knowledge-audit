@@ -1,0 +1,6 @@
+moco_cacl-L2-noknow_L3_sae_e100_s0 iu_cardiomegaly b=None: AUROC 0.9513 [0.9221, 0.9762]
+moco_cacl-L2-noknow_L3_sae_e100_s0 iu_opacity b=None: AUROC 0.7995 [0.7340, 0.8568]
+moco_cacl-L2-noknow_L3_sae_e100_s0 iu_atelectasis b=None: AUROC 0.8503 [0.7889, 0.9064]
+moco_cacl-L2-noknow_L3_sae_e100_s0 sz_tb b=None: AUROC 0.9322 [0.8868, 0.9666]
+moco_cacl-L2-noknow_L3_sae_e100_s0 mg_tb b=None: AUROC 0.7149 [0.6255, 0.7925]
+moco_cacl-L2-noknow_L3_sae_e100_s0 js_nodule b=None: AUROC 0.6447 [0.4607, 0.8252]

@@ -1,0 +1,31 @@
+RUN simclr_v3+safe-v5bank_L3_sae_e20_s0
+bank members: ['base', 'hf', 'lf', 'clahe', 'mask']
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 001/20 loss=2.9555 (73s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 002/20 loss=1.8038 (75s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 003/20 loss=1.5448 (76s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 004/20 loss=1.4396 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 005/20 loss=1.3750 (83s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 006/20 loss=1.3372 (88s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 007/20 loss=1.3070 (81s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 008/20 loss=1.2838 (78s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 009/20 loss=1.2616 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 010/20 loss=1.2471 (75s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 011/20 loss=1.2332 (76s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 012/20 loss=1.2100 (78s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 013/20 loss=1.1990 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 014/20 loss=1.1778 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 015/20 loss=1.1691 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 016/20 loss=1.1540 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 017/20 loss=1.1424 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 018/20 loss=1.1331 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 019/20 loss=1.1252 (77s)
+[simclr_v3+safe-v5bank_L3_sae_e20_s0] ep 020/20 loss=1.1226 (77s)
+simclr_v3+safe-v5bank_L3_sae_e20_s0 effusion b=100: AUROC 0.8094 [0.7657, 0.8505]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 effusion b=300: AUROC 0.8258 [0.7844, 0.8660]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 effusion b=600: AUROC 0.8330 [0.7932, 0.8701]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 cardiomegaly b=100: AUROC 0.8398 [0.7991, 0.8772]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 cardiomegaly b=300: AUROC 0.8454 [0.8035, 0.8825]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 cardiomegaly b=600: AUROC 0.8666 [0.8285, 0.9008]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 pneumothorax b=100: AUROC 0.7721 [0.7263, 0.8183]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 pneumothorax b=300: AUROC 0.8088 [0.7680, 0.8505]
+simclr_v3+safe-v5bank_L3_sae_e20_s0 pneumothorax b=600: AUROC 0.7952 [0.7526, 0.8384]

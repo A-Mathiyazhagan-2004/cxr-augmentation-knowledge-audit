@@ -1,0 +1,6 @@
+simclr_standard_L3_pixel_e100_s0 iu_cardiomegaly b=None: AUROC 0.9431 [0.9090, 0.9721]
+simclr_standard_L3_pixel_e100_s0 iu_opacity b=None: AUROC 0.8241 [0.7667, 0.8744]
+simclr_standard_L3_pixel_e100_s0 iu_atelectasis b=None: AUROC 0.8454 [0.7786, 0.9041]
+simclr_standard_L3_pixel_e100_s0 sz_tb b=None: AUROC 0.9195 [0.8704, 0.9602]
+simclr_standard_L3_pixel_e100_s0 mg_tb b=None: AUROC 0.5957 [0.4972, 0.6913]
+simclr_standard_L3_pixel_e100_s0 js_nodule b=None: AUROC 0.5724 [0.3380, 0.7879]

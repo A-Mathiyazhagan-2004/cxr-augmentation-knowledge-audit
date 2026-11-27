@@ -1,0 +1,7 @@
+simclr_none_L3_sae_e100_s0 iu_cardiomegaly b=None: AUROC 0.8548 [0.8017, 0.9051]
+simclr_none_L3_sae_e100_s0 iu_opacity b=None: AUROC 0.7164 [0.6486, 0.7784]
+simclr_none_L3_sae_e100_s0 iu_atelectasis b=None: AUROC 0.7719 [0.7001, 0.8427]
+simclr_none_L3_sae_e100_s0 sz_tb b=None: AUROC 0.9001 [0.8444, 0.9483]
+Caching 138 images -> /home/mathi/contrastive learning paper/augstudy/outputs/cache/img_138_f52280c90a0d.npy
+simclr_none_L3_sae_e100_s0 mg_tb b=None: AUROC 0.4713 [0.3643, 0.5705]
+simclr_none_L3_sae_e100_s0 js_nodule b=None: AUROC 0.5526 [0.3452, 0.7415]

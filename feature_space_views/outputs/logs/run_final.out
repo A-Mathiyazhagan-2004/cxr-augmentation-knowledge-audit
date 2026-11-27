@@ -1,0 +1,171 @@
+[skip] ssl_simclr_v3+safe_L3_sae_e20_s0
+[skip] eval_simclr_v3+safe_L3_sae_e20_s0
+[skip] ssl_simclr_safe_L3_sae_e20_s0
+[skip] eval_simclr_safe_L3_sae_e20_s0
+[skip] ssl_moco_v3+safe_L3_sae_e20_s0
+[skip] eval_moco_v3+safe_L3_sae_e20_s0
+[skip] ssl_moco_safe_L3_sae_e20_s0
+[skip] eval_moco_safe_L3_sae_e20_s0
+[skip] ssl_byol_v3+safe_L3_sae_e20_s0
+[skip] eval_byol_v3+safe_L3_sae_e20_s0
+[skip] ssl_byol_safe_L3_sae_e20_s0
+[skip] eval_byol_safe_L3_sae_e20_s0
+[skip] ssl_simsiam_v3+safe_L3_sae_e20_s0
+[skip] eval_simsiam_v3+safe_L3_sae_e20_s0
+[skip] ssl_simsiam_safe_L3_sae_e20_s0
+[skip] eval_simsiam_safe_L3_sae_e20_s0
+[skip] ssl_barlow_v3+safe_L3_sae_e20_s0
+[skip] eval_barlow_v3+safe_L3_sae_e20_s0
+[skip] ssl_barlow_safe_L3_sae_e20_s0
+[skip] eval_barlow_safe_L3_sae_e20_s0
+[skip] ssl_vicreg_v3+safe_L3_sae_e20_s0
+[skip] eval_vicreg_v3+safe_L3_sae_e20_s0
+[skip] ssl_vicreg_safe_L3_sae_e20_s0
+[skip] eval_vicreg_safe_L3_sae_e20_s0
+[skip] ssl_dino_v3+safe_L3_sae_e20_s0
+[2026-11-13 11:36:07] START eval_dino_v3+safe_L3_sae_e20_s0
+[2026-11-13 11:38:15] DONE  eval_dino_v3+safe_L3_sae_e20_s0
+[2026-11-13 11:38:15] START ssl_dino_safe_L3_sae_e20_s0
+[2026-11-13 12:16:57] DONE  ssl_dino_safe_L3_sae_e20_s0
+[2026-11-13 12:16:57] START eval_dino_safe_L3_sae_e20_s0
+[2026-11-13 12:19:04] DONE  eval_dino_safe_L3_sae_e20_s0
+[2026-11-13 12:19:04] START ssl_simclr_v3+safe_L3_sae_e20_s1
+[2026-11-13 12:45:44] DONE  ssl_simclr_v3+safe_L3_sae_e20_s1
+[2026-11-13 12:45:44] START eval_simclr_v3+safe_L3_sae_e20_s1
+[2026-11-13 12:48:08] DONE  eval_simclr_v3+safe_L3_sae_e20_s1
+[2026-11-13 12:48:08] START ssl_simclr_safe_L3_sae_e20_s1
+[2026-11-13 13:06:03] DONE  ssl_simclr_safe_L3_sae_e20_s1
+[2026-11-13 13:06:03] START eval_simclr_safe_L3_sae_e20_s1
+[2026-11-13 13:07:19] DONE  eval_simclr_safe_L3_sae_e20_s1
+[2026-11-13 13:07:19] START ssl_moco_v3+safe_L3_sae_e20_s1
+[2026-11-13 13:26:22] DONE  ssl_moco_v3+safe_L3_sae_e20_s1
+[2026-11-13 13:26:22] START eval_moco_v3+safe_L3_sae_e20_s1
+[2026-11-13 13:28:23] DONE  eval_moco_v3+safe_L3_sae_e20_s1
+[2026-11-13 13:28:23] START ssl_moco_safe_L3_sae_e20_s1
+[2026-11-13 13:41:22] DONE  ssl_moco_safe_L3_sae_e20_s1
+[2026-11-13 13:41:22] START eval_moco_safe_L3_sae_e20_s1
+[2026-11-13 13:43:18] DONE  eval_moco_safe_L3_sae_e20_s1
+[2026-11-13 13:43:18] START ssl_byol_v3+safe_L3_sae_e20_s1
+[2026-11-13 14:13:27] DONE  ssl_byol_v3+safe_L3_sae_e20_s1
+[2026-11-13 14:13:27] START eval_byol_v3+safe_L3_sae_e20_s1
+[2026-11-13 14:15:47] DONE  eval_byol_v3+safe_L3_sae_e20_s1
+[2026-11-13 14:15:47] START ssl_byol_safe_L3_sae_e20_s1
+[2026-11-13 14:39:00] DONE  ssl_byol_safe_L3_sae_e20_s1
+[2026-11-13 14:39:00] START eval_byol_safe_L3_sae_e20_s1
+[2026-11-13 14:40:59] DONE  eval_byol_safe_L3_sae_e20_s1
+[2026-11-13 14:40:59] START ssl_simsiam_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:05:18] DONE  ssl_simsiam_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:05:18] START eval_simsiam_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:07:49] DONE  eval_simsiam_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:07:49] START ssl_simsiam_safe_L3_sae_e20_s1
+[2026-11-13 15:26:12] DONE  ssl_simsiam_safe_L3_sae_e20_s1
+[2026-11-13 15:26:12] START eval_simsiam_safe_L3_sae_e20_s1
+[2026-11-13 15:29:14] DONE  eval_simsiam_safe_L3_sae_e20_s1
+[2026-11-13 15:29:14] START ssl_barlow_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:54:23] DONE  ssl_barlow_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:54:23] START eval_barlow_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:56:10] DONE  eval_barlow_v3+safe_L3_sae_e20_s1
+[2026-11-13 15:56:10] START ssl_barlow_safe_L3_sae_e20_s1
+[2026-11-13 16:14:31] DONE  ssl_barlow_safe_L3_sae_e20_s1
+[2026-11-13 16:14:31] START eval_barlow_safe_L3_sae_e20_s1
+[2026-11-13 16:15:39] DONE  eval_barlow_safe_L3_sae_e20_s1
+[2026-11-13 16:15:39] START ssl_vicreg_v3+safe_L3_sae_e20_s1
+[2026-11-13 16:43:02] DONE  ssl_vicreg_v3+safe_L3_sae_e20_s1
+[2026-11-13 16:43:02] START eval_vicreg_v3+safe_L3_sae_e20_s1
+[2026-11-13 16:44:43] DONE  eval_vicreg_v3+safe_L3_sae_e20_s1
+[2026-11-13 16:44:43] START ssl_vicreg_safe_L3_sae_e20_s1
+[2026-11-13 17:06:21] DONE  ssl_vicreg_safe_L3_sae_e20_s1
+[2026-11-13 17:06:21] START eval_vicreg_safe_L3_sae_e20_s1
+[2026-11-13 17:07:52] DONE  eval_vicreg_safe_L3_sae_e20_s1
+[2026-11-13 17:07:52] START ssl_dino_v3+safe_L3_sae_e20_s1
+[2026-11-13 17:53:20] DONE  ssl_dino_v3+safe_L3_sae_e20_s1
+[2026-11-13 17:53:20] START eval_dino_v3+safe_L3_sae_e20_s1
+[2026-11-13 17:55:50] DONE  eval_dino_v3+safe_L3_sae_e20_s1
+[2026-11-13 17:55:50] START ssl_dino_safe_L3_sae_e20_s1
+[2026-11-13 18:29:48] DONE  ssl_dino_safe_L3_sae_e20_s1
+[2026-11-13 18:29:48] START eval_dino_safe_L3_sae_e20_s1
+[2026-11-13 18:32:23] DONE  eval_dino_safe_L3_sae_e20_s1
+[2026-11-13 18:32:23] START ssl_simclr_v3+safe_L3_sae_e20_s2
+[2026-11-13 18:57:20] DONE  ssl_simclr_v3+safe_L3_sae_e20_s2
+[2026-11-13 18:57:20] START eval_simclr_v3+safe_L3_sae_e20_s2
+[2026-11-13 18:59:44] DONE  eval_simclr_v3+safe_L3_sae_e20_s2
+[2026-11-13 18:59:44] START ssl_simclr_safe_L3_sae_e20_s2
+[2026-11-13 19:17:56] DONE  ssl_simclr_safe_L3_sae_e20_s2
+[2026-11-13 19:17:56] START eval_simclr_safe_L3_sae_e20_s2
+[2026-11-13 19:19:09] DONE  eval_simclr_safe_L3_sae_e20_s2
+[2026-11-13 19:19:09] START ssl_moco_v3+safe_L3_sae_e20_s2
+[2026-11-13 19:39:00] DONE  ssl_moco_v3+safe_L3_sae_e20_s2
+[2026-11-13 19:39:00] START eval_moco_v3+safe_L3_sae_e20_s2
+[2026-11-13 19:40:35] DONE  eval_moco_v3+safe_L3_sae_e20_s2
+[2026-11-13 19:40:35] START ssl_moco_safe_L3_sae_e20_s2
+[2026-11-13 19:53:43] DONE  ssl_moco_safe_L3_sae_e20_s2
+[2026-11-13 19:53:43] START eval_moco_safe_L3_sae_e20_s2
+[2026-11-13 19:55:11] DONE  eval_moco_safe_L3_sae_e20_s2
+[2026-11-13 19:55:11] START ssl_byol_v3+safe_L3_sae_e20_s2
+[2026-11-13 20:25:22] DONE  ssl_byol_v3+safe_L3_sae_e20_s2
+[2026-11-13 20:25:22] START eval_byol_v3+safe_L3_sae_e20_s2
+[2026-11-13 20:27:05] DONE  eval_byol_v3+safe_L3_sae_e20_s2
+[2026-11-13 20:27:05] START ssl_byol_safe_L3_sae_e20_s2
+[2026-11-13 20:50:29] DONE  ssl_byol_safe_L3_sae_e20_s2
+[2026-11-13 20:50:29] START eval_byol_safe_L3_sae_e20_s2
+[2026-11-13 20:52:12] DONE  eval_byol_safe_L3_sae_e20_s2
+[2026-11-13 20:52:12] START ssl_simsiam_v3+safe_L3_sae_e20_s2
+[2026-11-13 21:17:35] DONE  ssl_simsiam_v3+safe_L3_sae_e20_s2
+[2026-11-13 21:17:35] START eval_simsiam_v3+safe_L3_sae_e20_s2
+[2026-11-13 21:19:44] DONE  eval_simsiam_v3+safe_L3_sae_e20_s2
+[2026-11-13 21:19:44] START ssl_simsiam_safe_L3_sae_e20_s2
+[2026-11-13 21:38:21] DONE  ssl_simsiam_safe_L3_sae_e20_s2
+[2026-11-13 21:38:21] START eval_simsiam_safe_L3_sae_e20_s2
+[2026-11-13 21:40:29] DONE  eval_simsiam_safe_L3_sae_e20_s2
+[2026-11-13 21:40:29] START ssl_barlow_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:05:53] DONE  ssl_barlow_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:05:53] START eval_barlow_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:07:10] DONE  eval_barlow_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:07:10] START ssl_barlow_safe_L3_sae_e20_s2
+[2026-11-13 22:25:54] DONE  ssl_barlow_safe_L3_sae_e20_s2
+[2026-11-13 22:25:54] START eval_barlow_safe_L3_sae_e20_s2
+[2026-11-13 22:27:03] DONE  eval_barlow_safe_L3_sae_e20_s2
+[2026-11-13 22:27:03] START ssl_vicreg_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:55:34] DONE  ssl_vicreg_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:55:34] START eval_vicreg_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:56:51] DONE  eval_vicreg_v3+safe_L3_sae_e20_s2
+[2026-11-13 22:56:51] START ssl_vicreg_safe_L3_sae_e20_s2
+[2026-11-13 23:18:39] DONE  ssl_vicreg_safe_L3_sae_e20_s2
+[2026-11-13 23:18:39] START eval_vicreg_safe_L3_sae_e20_s2
+[2026-11-13 23:19:49] DONE  eval_vicreg_safe_L3_sae_e20_s2
+[2026-11-13 23:19:49] START ssl_dino_v3+safe_L3_sae_e20_s2
+[2026-11-14 00:04:22] DONE  ssl_dino_v3+safe_L3_sae_e20_s2
+[2026-11-14 00:04:22] START eval_dino_v3+safe_L3_sae_e20_s2
+[2026-11-14 00:06:06] DONE  eval_dino_v3+safe_L3_sae_e20_s2
+[2026-11-14 00:06:06] START ssl_dino_safe_L3_sae_e20_s2
+[2026-11-14 00:40:20] DONE  ssl_dino_safe_L3_sae_e20_s2
+[2026-11-14 00:40:20] START eval_dino_safe_L3_sae_e20_s2
+[2026-11-14 00:42:25] DONE  eval_dino_safe_L3_sae_e20_s2
+[skip] ssl_simclr_standard_L3_sae_e20_s0
+[2026-11-14 00:42:25] START eval_simclr_standard_L3_sae_e20_s0
+[2026-11-14 00:43:50] DONE  eval_simclr_standard_L3_sae_e20_s0
+[2026-11-14 00:43:50] START ssl_moco_standard_L3_sae_e20_s0
+[2026-11-14 00:56:50] DONE  ssl_moco_standard_L3_sae_e20_s0
+[2026-11-14 00:56:50] START eval_moco_standard_L3_sae_e20_s0
+[2026-11-14 00:58:35] DONE  eval_moco_standard_L3_sae_e20_s0
+[2026-11-14 00:58:35] START ssl_byol_standard_L3_sae_e20_s0
+[2026-11-14 01:21:56] DONE  ssl_byol_standard_L3_sae_e20_s0
+[2026-11-14 01:21:56] START eval_byol_standard_L3_sae_e20_s0
+[2026-11-14 01:23:38] DONE  eval_byol_standard_L3_sae_e20_s0
+[2026-11-14 01:23:38] START ssl_simsiam_standard_L3_sae_e20_s0
+[2026-11-14 01:42:14] DONE  ssl_simsiam_standard_L3_sae_e20_s0
+[2026-11-14 01:42:14] START eval_simsiam_standard_L3_sae_e20_s0
+[2026-11-14 01:44:32] DONE  eval_simsiam_standard_L3_sae_e20_s0
+[2026-11-14 01:44:32] START ssl_barlow_standard_L3_sae_e20_s0
+[2026-11-14 02:02:52] DONE  ssl_barlow_standard_L3_sae_e20_s0
+[2026-11-14 02:02:52] START eval_barlow_standard_L3_sae_e20_s0
+[2026-11-14 02:04:18] DONE  eval_barlow_standard_L3_sae_e20_s0
+[2026-11-14 02:04:18] START ssl_vicreg_standard_L3_sae_e20_s0
+[2026-11-14 04:54:30] DONE  ssl_vicreg_standard_L3_sae_e20_s0
+[2026-11-14 04:54:30] START eval_vicreg_standard_L3_sae_e20_s0
+[2026-11-14 04:56:02] DONE  eval_vicreg_standard_L3_sae_e20_s0
+[2026-11-14 04:56:02] START ssl_dino_standard_L3_sae_e20_s0
+[2026-11-14 06:01:47] DONE  ssl_dino_standard_L3_sae_e20_s0
+[2026-11-14 06:01:47] START eval_dino_standard_L3_sae_e20_s0
+[2026-11-14 06:05:56] DONE  eval_dino_standard_L3_sae_e20_s0
+[2026-11-14 06:05:56] START label_eff_s0

@@ -1,0 +1,8 @@
+run,method,condition,seed,flip_auroc,flip_cos,rot_r2
+simclr_standard_L3_sae_e20_s0,simclr,standard,0,0.9676,0.995,0.9307
+simclr_safe_L3_sae_e20_s0,simclr,safe,0,0.9688,0.7965,0.4303
+simclr_tav_L3_sae_e20_s0,simclr,tav,0,0.9994,0.96,0.9682
+simclr_tavnoaux_L3_sae_e20_s0,simclr,tav,0,0.8707,0.9956,0.8515
+simclr_tavplaus_L3_sae_e20_s0,simclr,tav,0,0.9832,0.9572,0.9728
+moco_standard_L3_sae_e20_s0,moco,standard,0,0.9538,0.9954,0.93
+moco_safe_L3_sae_e20_s0,moco,safe,0,0.9151,0.9352,0.8528

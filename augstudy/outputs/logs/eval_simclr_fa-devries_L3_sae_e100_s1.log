@@ -1,0 +1,6 @@
+simclr_fa-devries_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.9334 [0.9031, 0.9596]
+simclr_fa-devries_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.7657 [0.7022, 0.8276]
+simclr_fa-devries_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8058 [0.7371, 0.8670]
+simclr_fa-devries_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9221 [0.8739, 0.9592]
+simclr_fa-devries_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6974 [0.6050, 0.7836]
+simclr_fa-devries_L3_sae_e100_s1 js_nodule b=None: AUROC 0.6798 [0.4861, 0.8441]

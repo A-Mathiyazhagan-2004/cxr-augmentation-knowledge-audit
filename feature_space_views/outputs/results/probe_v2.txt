@@ -1,0 +1,24 @@
+0 effusion 100 base=0.751/0.722 cosine=0.740/0.713 ssim=0.746/0.709 nmi=0.752/0.720 epi=0.744/0.715 base+cosine=0.745/0.719 base+ssim=0.749/0.716 base+nmi=0.751/0.721 base+epi=0.750/0.720 all=0.739/0.708
+0 effusion 600 base=0.789/0.791 cosine=0.811/0.787 ssim=0.789/0.780 nmi=0.792/0.777 epi=0.790/0.765 base+cosine=0.802/0.795 base+ssim=0.797/0.790 base+nmi=0.795/0.787 base+epi=0.795/0.791 all=0.804/0.786
+0 cardiomegaly 100 base=0.701/0.723 cosine=0.680/0.718 ssim=0.690/0.724 nmi=0.691/0.722 epi=0.691/0.721 base+cosine=0.684/0.726 base+ssim=0.690/0.730 base+nmi=0.689/0.728 base+epi=0.693/0.728 all=0.677/0.725
+0 cardiomegaly 600 base=0.837/0.772 cosine=0.842/0.758 ssim=0.849/0.736 nmi=0.838/0.744 epi=0.823/0.748 base+cosine=0.848/0.769 base+ssim=0.853/0.747 base+nmi=0.846/0.754 base+epi=0.835/0.761 all=0.838/0.749
+0 pneumothorax 100 base=0.578/0.577 cosine=0.551/0.594 ssim=0.550/0.574 nmi=0.553/0.588 epi=0.565/0.552 base+cosine=0.559/0.575 base+ssim=0.566/0.578 base+nmi=0.558/0.568 base+epi=0.574/0.563 all=0.553/0.568
+0 pneumothorax 600 base=0.751/0.703 cosine=0.686/0.707 ssim=0.713/0.664 nmi=0.699/0.659 epi=0.698/0.696 base+cosine=0.725/0.699 base+ssim=0.744/0.701 base+nmi=0.725/0.690 base+epi=0.727/0.698 all=0.718/0.688
+1 effusion 100 base=0.754/0.759 cosine=0.757/0.740 ssim=0.764/0.747 nmi=0.779/0.747 epi=0.781/0.744 base+cosine=0.762/0.749 base+ssim=0.762/0.751 base+nmi=0.769/0.752 base+epi=0.772/0.749 all=0.773/0.751
+1 effusion 600 base=0.770/0.795 cosine=0.816/0.788 ssim=0.810/0.781 nmi=0.809/0.778 epi=0.801/0.778 base+cosine=0.799/0.800 base+ssim=0.797/0.797 base+nmi=0.798/0.781 base+epi=0.793/0.796 all=0.812/0.795
+1 cardiomegaly 100 base=0.792/0.709 cosine=0.801/0.702 ssim=0.780/0.705 nmi=0.781/0.698 epi=0.788/0.700 base+cosine=0.801/0.711 base+ssim=0.787/0.709 base+nmi=0.788/0.707 base+epi=0.791/0.706 all=0.789/0.706
+1 cardiomegaly 600 base=0.832/0.779 cosine=0.845/0.769 ssim=0.851/0.756 nmi=0.839/0.755 epi=0.826/0.761 base+cosine=0.854/0.777 base+ssim=0.851/0.777 base+nmi=0.846/0.769 base+epi=0.844/0.775 all=0.852/0.768
+1 pneumothorax 100 base=0.717/0.665 cosine=0.663/0.675 ssim=0.682/0.668 nmi=0.687/0.672 epi=0.686/0.677 base+cosine=0.692/0.676 base+ssim=0.704/0.671 base+nmi=0.700/0.670 base+epi=0.704/0.676 all=0.670/0.672
+1 pneumothorax 600 base=0.769/0.697 cosine=0.706/0.711 ssim=0.722/0.691 nmi=0.724/0.691 epi=0.718/0.696 base+cosine=0.739/0.690 base+ssim=0.754/0.692 base+nmi=0.750/0.689 base+epi=0.747/0.697 all=0.734/0.707
+
+MEAN (val / test) over tasks x budgets x seeds:
+  base           val=0.7533  test=0.7242
+  cosine         val=0.7415  test=0.7218
+  ssim           val=0.7454  test=0.7111
+  nmi            val=0.7453  test=0.7126
+  epi            val=0.7427  test=0.7129
+  base+cosine    val=0.7510  test=0.7238
+  base+ssim      val=0.7544  test=0.7215
+  base+nmi       val=0.7512  test=0.7180
+  base+epi       val=0.7522  test=0.7217
+  all            val=0.7467  test=0.7186

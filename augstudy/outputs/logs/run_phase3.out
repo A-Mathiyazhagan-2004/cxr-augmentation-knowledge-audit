@@ -1,0 +1,11 @@
+[2026-11-26 21:49:43] START ssl_simclr_fa-devries_L3_sae_e100_s0
+[2026-11-26 21:58:47] DONE  ssl_simclr_fa-devries_L3_sae_e100_s0
+[2026-11-26 21:58:47] START eval_simclr_fa-devries_L3_sae_e100_s0
+[2026-11-26 21:59:43] DONE  eval_simclr_fa-devries_L3_sae_e100_s0
+[2026-11-26 21:59:43] START ssl_simclr_fa-mochi_L3_sae_e100_s0
+[2026-11-26 22:08:49] DONE  ssl_simclr_fa-mochi_L3_sae_e100_s0
+[2026-11-26 22:08:49] START eval_simclr_fa-mochi_L3_sae_e100_s0
+[2026-11-26 22:09:46] DONE  eval_simclr_fa-mochi_L3_sae_e100_s0
+[2026-11-26 22:09:46] START acquisition
+[2026-11-26 22:47:04] DONE  acquisition
+PHASE3 DONE Thu Nov 26 22:47:04 UTC 2026

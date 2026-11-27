@@ -1,0 +1,50 @@
+{'task': 'iu_cardiomegaly', 'level': 'L0', 'auroc_clean': 0.9553001277139207, 'auroc_aug': np.float64(0.9553001277139208), 'auroc_aug_sd': np.float64(1.1102230246251565e-16), 'true_conf_drop': np.float32(0.0), 'decision_flip': np.float64(0.0), 'ece_clean': np.float64(0.12499203342397552), 'ece_aug': np.float64(0.12499203342397554)}
+{'task': 'iu_cardiomegaly', 'level': 'L1', 'auroc_clean': 0.9553001277139207, 'auroc_aug': np.float64(0.9324770695460352), 'auroc_aug_sd': np.float64(0.006837455743266468), 'true_conf_drop': np.float32(0.19503163), 'decision_flip': np.float64(0.15351681957186547), 'ece_clean': np.float64(0.12499203342397552), 'ece_aug': np.float64(0.3311535803960004)}
+{'task': 'iu_cardiomegaly', 'level': 'L2', 'auroc_clean': 0.9553001277139207, 'auroc_aug': np.float64(0.7950597933356554), 'auroc_aug_sd': np.float64(0.022647242783048926), 'true_conf_drop': np.float32(0.44955915), 'decision_flip': np.float64(0.3856269113149847), 'ece_clean': np.float64(0.12499203342397552), 'ece_aug': np.float64(0.5838923971319645)}
+{'task': 'iu_cardiomegaly', 'level': 'L3', 'auroc_clean': 0.9553001277139207, 'auroc_aug': np.float64(0.7634680134680135), 'auroc_aug_sd': np.float64(0.03350407197929997), 'true_conf_drop': np.float32(0.37022248), 'decision_flip': np.float64(0.2452599388379205), 'ece_clean': np.float64(0.12499203342397552), 'ece_aug': np.float64(0.4650701373018074)}
+{'task': 'iu_opacity', 'level': 'L0', 'auroc_clean': 0.842911877394636, 'auroc_aug': np.float64(0.842911877394636), 'auroc_aug_sd': np.float64(0.0), 'true_conf_drop': np.float32(0.0), 'decision_flip': np.float64(0.0), 'ece_clean': np.float64(0.1114299635713299), 'ece_aug': np.float64(0.1114299635713299)}
+{'task': 'iu_opacity', 'level': 'L1', 'auroc_clean': 0.842911877394636, 'auroc_aug': np.float64(0.7924554183813444), 'auroc_aug_sd': np.float64(0.018901734263327318), 'true_conf_drop': np.float32(0.24612705), 'decision_flip': np.float64(0.3692982456140351), 'ece_clean': np.float64(0.1114299635713299), 'ece_aug': np.float64(0.3520559814965559)}
+{'task': 'iu_opacity', 'level': 'L2', 'auroc_clean': 0.842911877394636, 'auroc_aug': np.float64(0.6796840262996074), 'auroc_aug_sd': np.float64(0.036012884102224994), 'true_conf_drop': np.float32(0.3887403), 'decision_flip': np.float64(0.5345029239766081), 'ece_clean': np.float64(0.1114299635713299), 'ece_aug': np.float64(0.48480907085825475)}
+{'task': 'iu_opacity', 'level': 'L3', 'auroc_clean': 0.842911877394636, 'auroc_aug': np.float64(0.6671160304621351), 'auroc_aug_sd': np.float64(0.03167729197316303), 'true_conf_drop': np.float32(0.31255808), 'decision_flip': np.float64(0.3637426900584796), 'ece_clean': np.float64(0.1114299635713299), 'ece_aug': np.float64(0.35286324840550964)}
+{'task': 'iu_atelectasis', 'level': 'L0', 'auroc_clean': 0.9303959131545338, 'auroc_aug': np.float64(0.9303959131545338), 'auroc_aug_sd': np.float64(0.0), 'true_conf_drop': np.float32(0.0), 'decision_flip': np.float64(0.0), 'ece_clean': np.float64(0.06904564480538722), 'ece_aug': np.float64(0.06904564480538722)}
+{'task': 'iu_atelectasis', 'level': 'L1', 'auroc_clean': 0.9303959131545338, 'auroc_aug': np.float64(0.8662044639056132), 'auroc_aug_sd': np.float64(0.012248235772160112), 'true_conf_drop': np.float32(0.21613236), 'decision_flip': np.float64(0.3712962962962963), 'ece_clean': np.float64(0.06904564480538722), 'ece_aug': np.float64(0.29040606123061824)}
+{'task': 'iu_atelectasis', 'level': 'L2', 'auroc_clean': 0.9303959131545338, 'auroc_aug': np.float64(0.7599586450161162), 'auroc_aug_sd': np.float64(0.017715010398766304), 'true_conf_drop': np.float32(0.51312053), 'decision_flip': np.float64(0.6669753086419752), 'ece_clean': np.float64(0.06904564480538722), 'ece_aug': np.float64(0.6174171177842827)}
+{'task': 'iu_atelectasis', 'level': 'L3', 'auroc_clean': 0.9303959131545338, 'auroc_aug': np.float64(0.7402815787873258), 'auroc_aug_sd': np.float64(0.029154008500843754), 'true_conf_drop': np.float32(0.37866753), 'decision_flip': np.float64(0.6077160493827162), 'ece_clean': np.float64(0.06904564480538722), 'ece_aug': np.float64(0.43063541189537463)}
+{'task': 'sz_tb', 'level': 'L0', 'auroc_clean': 0.979766081871345, 'auroc_aug': np.float64(0.979766081871345), 'auroc_aug_sd': np.float64(0.0), 'true_conf_drop': np.float32(0.0), 'decision_flip': np.float64(0.0), 'ece_clean': np.float64(0.0886617884830092), 'ece_aug': np.float64(0.0886617884830092)}
+{'task': 'sz_tb', 'level': 'L1', 'auroc_clean': 0.979766081871345, 'auroc_aug': np.float64(0.852701754385965), 'auroc_aug_sd': np.float64(0.03598734430944144), 'true_conf_drop': np.float32(0.14129157), 'decision_flip': np.float64(0.2507575757575758), 'ece_clean': np.float64(0.0886617884830092), 'ece_aug': np.float64(0.11780977646650917)}
+{'task': 'sz_tb', 'level': 'L2', 'auroc_clean': 0.979766081871345, 'auroc_aug': np.float64(0.7039532163742689), 'auroc_aug_sd': np.float64(0.03818765571051131), 'true_conf_drop': np.float32(0.26108438), 'decision_flip': np.float64(0.375), 'ece_clean': np.float64(0.0886617884830092), 'ece_aug': np.float64(0.1746197968664946)}
+{'task': 'sz_tb', 'level': 'L3', 'auroc_clean': 0.979766081871345, 'auroc_aug': np.float64(0.6569824561403509), 'auroc_aug_sd': np.float64(0.031260941588490423), 'true_conf_drop': np.float32(0.3317265), 'decision_flip': np.float64(0.40303030303030296), 'ece_clean': np.float64(0.0886617884830092), 'ece_aug': np.float64(0.2581495070350216)}
+{'task': 'js_nodule', 'level': 'L0', 'auroc_clean': 0.6995614035087719, 'auroc_aug': np.float64(0.699561403508772), 'auroc_aug_sd': np.float64(1.1102230246251565e-16), 'true_conf_drop': np.float32(0.0), 'decision_flip': np.float64(0.0), 'ece_clean': np.float64(0.2510560815036297), 'ece_aug': np.float64(0.2510560815036297)}
+{'task': 'js_nodule', 'level': 'L1', 'auroc_clean': 0.6995614035087719, 'auroc_aug': np.float64(0.5953947368421053), 'auroc_aug_sd': np.float64(0.06787626114272878), 'true_conf_drop': np.float32(0.03905924), 'decision_flip': np.float64(0.35), 'ece_clean': np.float64(0.2510560815036297), 'ece_aug': np.float64(0.21346559850871563)}
+{'task': 'js_nodule', 'level': 'L2', 'auroc_clean': 0.6995614035087719, 'auroc_aug': np.float64(0.5657894736842106), 'auroc_aug_sd': np.float64(0.08589243498592665), 'true_conf_drop': np.float32(0.115220055), 'decision_flip': np.float64(0.394), 'ece_clean': np.float64(0.2510560815036297), 'ece_aug': np.float64(0.34670467489957807)}
+{'task': 'js_nodule', 'level': 'L3', 'auroc_clean': 0.6995614035087719, 'auroc_aug': np.float64(0.568311403508772), 'auroc_aug_sd': np.float64(0.06128601305580074), 'true_conf_drop': np.float32(0.16741134), 'decision_flip': np.float64(0.39), 'ece_clean': np.float64(0.2510560815036297), 'ece_aug': np.float64(0.43811286669969557)}
+js_nodule L1: n=380 spearman(lesion_kept, conf_drop)=0.010 p=0.85; drop | kept<0.1 = nan, drop | kept>=0.5 = 0.038
+js_nodule L2: n=380 spearman(lesion_kept, conf_drop)=-0.010 p=0.85; drop | kept<0.1 = 0.159, drop | kept>=0.5 = 0.176
+js_nodule L3: n=380 spearman(lesion_kept, conf_drop)=-0.006 p=0.91; drop | kept<0.1 = 0.276, drop | kept>=0.5 = 0.273
+sz_tb L1: n=740 spearman(lesion_kept, conf_drop)=0.114 p=0.0018; drop | kept<0.1 = nan, drop | kept>=0.5 = 0.006
+sz_tb L2: n=740 spearman(lesion_kept, conf_drop)=0.019 p=0.61; drop | kept<0.1 = 0.107, drop | kept>=0.5 = 0.099
+sz_tb L3: n=740 spearman(lesion_kept, conf_drop)=-0.048 p=0.2; drop | kept<0.1 = 0.445, drop | kept>=0.5 = 0.412
+/home/mathi/contrastive learning paper/augstudy/evaluate_clinical.py:205: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  cs, _ = linalg.sqrtm(s1 @ s2, disp=False)
+/home/mathi/contrastive learning paper/augstudy/evaluate_clinical.py:205: LinAlgWarning: Matrix is singular. The result might be inaccurate or the array might not have a square root.
+  cs, _ = linalg.sqrtm(s1 @ s2, disp=False)
+{'task': 'iu_cardiomegaly', 'level': 'L0', 'fd': -0.00010177662822336766, 'fd_clean_floor': 219.18171111244448}
+{'task': 'iu_cardiomegaly', 'level': 'L1', 'fd': 140.61650326816925, 'fd_clean_floor': 219.18171111244448}
+{'task': 'iu_cardiomegaly', 'level': 'L2', 'fd': 326.2155260317959, 'fd_clean_floor': 219.18171111244448}
+{'task': 'iu_cardiomegaly', 'level': 'L3', 'fd': 302.9267932453586, 'fd_clean_floor': 219.18171111244448}
+{'task': 'iu_opacity', 'level': 'L0', 'fd': -5.301228456409894e-05, 'fd_clean_floor': 134.4395054433431}
+{'task': 'iu_opacity', 'level': 'L1', 'fd': 217.8459899635517, 'fd_clean_floor': 134.4395054433431}
+{'task': 'iu_opacity', 'level': 'L2', 'fd': 374.511029934781, 'fd_clean_floor': 134.4395054433431}
+{'task': 'iu_opacity', 'level': 'L3', 'fd': 228.04159400236037, 'fd_clean_floor': 134.4395054433431}
+{'task': 'iu_atelectasis', 'level': 'L0', 'fd': -7.518801372022431e-05, 'fd_clean_floor': 208.89438210062798}
+{'task': 'iu_atelectasis', 'level': 'L1', 'fd': 251.25189217076743, 'fd_clean_floor': 208.89438210062798}
+{'task': 'iu_atelectasis', 'level': 'L2', 'fd': 718.7012365720332, 'fd_clean_floor': 208.89438210062798}
+{'task': 'iu_atelectasis', 'level': 'L3', 'fd': 299.01126208207666, 'fd_clean_floor': 208.89438210062798}
+{'task': 'sz_tb', 'level': 'L0', 'fd': -0.00026493915368490205, 'fd_clean_floor': 590.1298538675818}
+{'task': 'sz_tb', 'level': 'L1', 'fd': 158.69476629539736, 'fd_clean_floor': 590.1298538675818}
+{'task': 'sz_tb', 'level': 'L2', 'fd': 263.93790739296776, 'fd_clean_floor': 590.1298538675818}
+{'task': 'sz_tb', 'level': 'L3', 'fd': 302.11204056839193, 'fd_clean_floor': 590.1298538675818}
+{'task': 'js_nodule', 'level': 'L0', 'fd': -3.1779057085026886e-05, 'fd_clean_floor': 215.33741182474125}
+{'task': 'js_nodule', 'level': 'L1', 'fd': 250.27111867858412, 'fd_clean_floor': 215.33741182474125}
+{'task': 'js_nodule', 'level': 'L2', 'fd': 313.98405232117113, 'fd_clean_floor': 215.33741182474125}
+{'task': 'js_nodule', 'level': 'L3', 'fd': 360.9089330533846, 'fd_clean_floor': 215.33741182474125}

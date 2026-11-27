@@ -1,0 +1,7 @@
+RUN moco_eas0_L3_sae_e20_s0
+bank members: ['base', 'cosine', 'ssim', 'nmi', 'epi']
+[moco_eas0_L3_sae_e20_s0] ep 001/20 loss=7.2212 (69s)
+[moco_eas0_L3_sae_e20_s0] ep 002/20 loss=5.6983 (68s)
+[moco_eas0_L3_sae_e20_s0] ep 003/20 loss=4.9963 (68s)
+[moco_eas0_L3_sae_e20_s0] ep 004/20 loss=4.7279 (68s)
+[moco_eas0_L3_sae_e20_s0] ep 005/20 loss=4.5874 (72s)

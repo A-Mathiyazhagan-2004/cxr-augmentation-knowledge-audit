@@ -1,0 +1,11 @@
+model,n,n_left,K7_side_auroc,task
+ref_iu_cardiomegaly,375,136,0.6301070637460005,iu_cardiomegaly
+ref_iu_cardiomegaly_s1,375,136,0.6466588727541226,iu_cardiomegaly
+ref_iu_cardiomegaly_L1,375,136,0.5988493723849373,iu_cardiomegaly
+ref_iu_cardiomegaly_L2,375,136,0.5801439822791041,iu_cardiomegaly
+ref_iu_cardiomegaly_L3,375,136,0.606571498892444,iu_cardiomegaly
+ref_sz_tb,375,136,0.6108478956436131,sz_tb
+ref_sz_tb_s1,375,136,0.5858355894659119,sz_tb
+ref_sz_tb_L1,375,136,0.6223849372384938,sz_tb
+ref_sz_tb_L2,375,136,0.676162933792764,sz_tb
+ref_sz_tb_L3,375,136,0.6227233571252769,sz_tb

@@ -1,0 +1,15 @@
+simclr_v3+safe_L3_sae_e20_s1 effusion b=100: AUROC 0.8121 [0.7682, 0.8538]
+Caching 600 images -> /home/mathi/contrastive learning paper/outputs/cache/img_600_fe48ab7b25b5.npy
+  cached 0/600
+simclr_v3+safe_L3_sae_e20_s1 effusion b=300: AUROC 0.8396 [0.7993, 0.8777]
+simclr_v3+safe_L3_sae_e20_s1 effusion b=600: AUROC 0.8492 [0.8124, 0.8858]
+simclr_v3+safe_L3_sae_e20_s1 cardiomegaly b=100: AUROC 0.8580 [0.8169, 0.8946]
+Caching 600 images -> /home/mathi/contrastive learning paper/outputs/cache/img_600_efef0a1d43fa.npy
+  cached 0/600
+simclr_v3+safe_L3_sae_e20_s1 cardiomegaly b=300: AUROC 0.8701 [0.8331, 0.9032]
+simclr_v3+safe_L3_sae_e20_s1 cardiomegaly b=600: AUROC 0.8760 [0.8404, 0.9090]
+simclr_v3+safe_L3_sae_e20_s1 pneumothorax b=100: AUROC 0.7883 [0.7421, 0.8326]
+Caching 600 images -> /home/mathi/contrastive learning paper/outputs/cache/img_600_304dc765bf39.npy
+  cached 0/600
+simclr_v3+safe_L3_sae_e20_s1 pneumothorax b=300: AUROC 0.8001 [0.7539, 0.8424]
+simclr_v3+safe_L3_sae_e20_s1 pneumothorax b=600: AUROC 0.8249 [0.7820, 0.8626]

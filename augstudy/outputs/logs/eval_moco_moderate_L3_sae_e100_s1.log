@@ -1,0 +1,6 @@
+moco_moderate_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.9502 [0.9140, 0.9771]
+moco_moderate_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.7732 [0.7052, 0.8333]
+moco_moderate_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8369 [0.7747, 0.8925]
+moco_moderate_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9301 [0.8827, 0.9685]
+moco_moderate_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6862 [0.5928, 0.7713]
+moco_moderate_L3_sae_e100_s1 js_nodule b=None: AUROC 0.5680 [0.3688, 0.7669]

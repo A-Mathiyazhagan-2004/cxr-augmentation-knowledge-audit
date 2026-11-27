@@ -1,0 +1,76 @@
+Caching 504 images -> /home/mathi/contrastive learning paper/outputs/cache/img_504_784f0d2b3327.npy
+  cached 0/504
+Device cuda | base pool 99341 (whole NIH minus held-out patients) | branch pool 4763 (partial train) | val 504
+====================================================================== 
+Training base SAE on the clean split
+Caching 99341 images -> /home/mathi/contrastive learning paper/outputs/cache/img_99341_ad6bdbd89a25.npy
+  cached 0/99341
+  cached 10000/99341
+  cached 20000/99341
+  cached 30000/99341
+  cached 40000/99341
+  cached 50000/99341
+  cached 60000/99341
+  cached 70000/99341
+  cached 80000/99341
+  cached 90000/99341
+[base] 001 loss=0.008021 val SSIM=0.8099 PSNR=28.05 (75s)
+[base] 002 loss=0.002033 val SSIM=0.8647 PSNR=30.77 (78s)
+[base] 003 loss=0.001407 val SSIM=0.8943 PSNR=31.47 (79s)
+[base] 004 loss=0.001062 val SSIM=0.9124 PSNR=32.71 (79s)
+[base] 005 loss=0.000869 val SSIM=0.9243 PSNR=33.23 (78s)
+[base] 006 loss=0.000748 val SSIM=0.9329 PSNR=33.70 (78s)
+[base] 007 loss=0.000672 val SSIM=0.9370 PSNR=34.56 (78s)
+[base] 008 loss=0.000617 val SSIM=0.9383 PSNR=34.54 (78s)
+[base] 009 loss=0.000562 val SSIM=0.9435 PSNR=34.37 (78s)
+[base] 010 loss=0.000520 val SSIM=0.9489 PSNR=34.88 (78s)
+[base] 011 loss=0.000498 val SSIM=0.9431 PSNR=34.55 (78s)
+[base] 012 loss=0.000478 val SSIM=0.9522 PSNR=35.32 (78s)
+[base] 013 loss=0.000454 val SSIM=0.9515 PSNR=35.24 (78s)
+[base] 014 loss=0.000428 val SSIM=0.9547 PSNR=35.65 (78s)
+[base] 015 loss=0.000415 val SSIM=0.9572 PSNR=35.96 (78s)
+[base] 016 loss=0.000393 val SSIM=0.9552 PSNR=36.13 (78s)
+[base] 017 loss=0.000385 val SSIM=0.9551 PSNR=35.98 (78s)
+[base] 018 loss=0.000357 val SSIM=0.9563 PSNR=35.92 (78s)
+[base] 019 loss=0.000346 val SSIM=0.9623 PSNR=36.75 (78s)
+[base] 020 loss=0.000336 val SSIM=0.9614 PSNR=35.73 (78s)
+[base] 021 loss=0.000325 val SSIM=0.9601 PSNR=36.75 (78s)
+[base] 022 loss=0.000316 val SSIM=0.9619 PSNR=36.80 (78s)
+[base] 023 loss=0.000307 val SSIM=0.9631 PSNR=37.00 (78s)
+[base] 024 loss=0.000304 val SSIM=0.9649 PSNR=37.11 (78s)
+[base] 025 loss=0.000296 val SSIM=0.9604 PSNR=36.26 (78s)
+[base] 026 loss=0.000291 val SSIM=0.9631 PSNR=36.82 (78s)
+[base] 027 loss=0.000283 val SSIM=0.9668 PSNR=37.20 (78s)
+[base] 028 loss=0.000273 val SSIM=0.9660 PSNR=36.95 (76s)
+[base] 029 loss=0.000271 val SSIM=0.9662 PSNR=37.34 (78s)
+[base] 030 loss=0.000270 val SSIM=0.9673 PSNR=37.14 (72s)
+[base] 031 loss=0.000261 val SSIM=0.9674 PSNR=37.41 (72s)
+[base] 032 loss=0.000259 val SSIM=0.9664 PSNR=37.47 (72s)
+[base] 033 loss=0.000255 val SSIM=0.9685 PSNR=37.24 (72s)
+[base] 034 loss=0.000251 val SSIM=0.9660 PSNR=37.54 (73s)
+[base] 035 loss=0.000247 val SSIM=0.9690 PSNR=37.23 (72s)
+[base] 036 loss=0.000245 val SSIM=0.9651 PSNR=36.56 (72s)
+[base] 037 loss=0.000245 val SSIM=0.9703 PSNR=37.47 (72s)
+[base] 038 loss=0.000244 val SSIM=0.9681 PSNR=37.70 (72s)
+[base] 039 loss=0.000240 val SSIM=0.9683 PSNR=37.63 (72s)
+[base] 040 loss=0.000236 val SSIM=0.9692 PSNR=37.86 (75s)
+[base] 041 loss=0.000235 val SSIM=0.9681 PSNR=36.75 (72s)
+[base] 042 loss=0.000234 val SSIM=0.9677 PSNR=37.26 (72s)
+[base] 043 loss=0.000228 val SSIM=0.9696 PSNR=37.81 (72s)
+[base] 044 loss=0.000229 val SSIM=0.9672 PSNR=37.76 (72s)
+[base] 045 loss=0.000227 val SSIM=0.9690 PSNR=37.76 (72s)
+[base] 046 loss=0.000228 val SSIM=0.9668 PSNR=37.28 (72s)
+[base] 047 loss=0.000224 val SSIM=0.9686 PSNR=37.94 (72s)
+[base] 048 loss=0.000225 val SSIM=0.9678 PSNR=36.99 (72s)
+[base] 049 loss=0.000221 val SSIM=0.9677 PSNR=37.90 (74s)
+[base] 050 loss=0.000221 val SSIM=0.9699 PSNR=37.89 (73s)
+[base] 051 loss=0.000220 val SSIM=0.9694 PSNR=37.38 (74s)
+[base] 052 loss=0.000218 val SSIM=0.9700 PSNR=37.76 (74s)
+[base] 053 loss=0.000219 val SSIM=0.9715 PSNR=38.06 (74s)
+[base] 054 loss=0.000217 val SSIM=0.9699 PSNR=38.03 (74s)
+[base] 055 loss=0.000218 val SSIM=0.9670 PSNR=37.03 (83s)
+[base] 056 loss=0.000216 val SSIM=0.9698 PSNR=37.43 (89s)
+[base] 057 loss=0.000213 val SSIM=0.9722 PSNR=37.83 (88s)
+[base] 058 loss=0.000211 val SSIM=0.9710 PSNR=37.91 (88s)
+[base] 059 loss=0.000208 val SSIM=0.9706 PSNR=38.21 (88s)
+[base] 060 loss=0.000206 val SSIM=0.9723 PSNR=38.23 (88s)

@@ -1,0 +1,2 @@
+RUN byol_tavplaus_L3_sae_e20_s0
+bank members: ['base', 'cosine', 'ssim', 'nmi', 'epi']

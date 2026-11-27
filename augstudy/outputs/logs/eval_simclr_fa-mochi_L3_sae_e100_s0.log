@@ -1,0 +1,6 @@
+simclr_fa-mochi_L3_sae_e100_s0 iu_cardiomegaly b=None: AUROC 0.9288 [0.8955, 0.9586]
+simclr_fa-mochi_L3_sae_e100_s0 iu_opacity b=None: AUROC 0.7676 [0.7080, 0.8264]
+simclr_fa-mochi_L3_sae_e100_s0 iu_atelectasis b=None: AUROC 0.7948 [0.7244, 0.8626]
+simclr_fa-mochi_L3_sae_e100_s0 sz_tb b=None: AUROC 0.9198 [0.8692, 0.9630]
+simclr_fa-mochi_L3_sae_e100_s0 mg_tb b=None: AUROC 0.6343 [0.5373, 0.7261]
+simclr_fa-mochi_L3_sae_e100_s0 js_nodule b=None: AUROC 0.6250 [0.4374, 0.7975]

@@ -1,0 +1,6 @@
+byol_standard_L3_sae_e100_s1 iu_cardiomegaly b=None: AUROC 0.8995 [0.8558, 0.9359]
+byol_standard_L3_sae_e100_s1 iu_opacity b=None: AUROC 0.7540 [0.6878, 0.8143]
+byol_standard_L3_sae_e100_s1 iu_atelectasis b=None: AUROC 0.8050 [0.7365, 0.8702]
+byol_standard_L3_sae_e100_s1 sz_tb b=None: AUROC 0.9039 [0.8452, 0.9500]
+byol_standard_L3_sae_e100_s1 mg_tb b=None: AUROC 0.6403 [0.5494, 0.7308]
+byol_standard_L3_sae_e100_s1 js_nodule b=None: AUROC 0.6645 [0.4719, 0.8274]
